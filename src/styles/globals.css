@@ -1,0 +1,253 @@
+@import '@animaliads/animalia-icon/regular';
+@import '@animaliads/animalia-icon/fill';
+
+/* Import Animalia Design System Variables */
+@import './brand.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Design tokens - can be customized per theme */
+    --transition-duration: 200ms;
+    --transition-timing: cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Button - Primary */
+    --btn-primary-bg: var(--color-action-default);
+    --btn-primary-bg-hover: var(--color-action-hover);
+    --btn-primary-bg-pressed: var(--color-action-pressed);
+    --btn-primary-text: var(--color-neutral-light-0);
+
+    /* Button - Secondary */
+    --btn-secondary-text: var(--color-action-default);
+    --btn-secondary-border: var(--color-action-default);
+    --btn-secondary-bg-hover: var(--color-brand-01-lighter);
+    --btn-secondary-text-hover: var(--color-action-focus);
+    --btn-secondary-border-hover: var(--color-action-focus);
+    --btn-secondary-bg-pressed: var(--color-brand-01-light);
+    --btn-secondary-text-pressed: var(--color-action-focus);
+    --btn-secondary-border-pressed: var(--color-action-focus);
+
+    /* Button - Secondary Danger */
+    --btn-secondary-danger-text: var(--color-feedback-negative-dark);
+    --btn-secondary-danger-border: var(--color-feedback-negative-dark);
+    --btn-secondary-danger-bg-hover: var(--color-feedback-negative-lighter);
+    --btn-secondary-danger-text-hover: var(--color-feedback-negative-darkest);
+    --btn-secondary-danger-border-hover: var(--color-feedback-negative-darkest);
+    --btn-secondary-danger-bg-pressed: var(--color-feedback-negative-light);
+    --btn-secondary-danger-text-pressed: var(--color-feedback-negative-darkest);
+    --btn-secondary-danger-border-pressed: var(--color-feedback-negative-darkest);
+
+    /* Button - Tertiary */
+    --btn-tertiary-text: var(--color-action-default);
+    --btn-tertiary-text-hover: var(--color-action-focus);
+    --btn-tertiary-bg-hover: var(--color-brand-01-lighter);
+    --btn-tertiary-bg-pressed: var(--color-brand-01-light);
+    --btn-tertiary-text-pressed: var(--color-action-pressed);
+
+    /* Button - Danger */
+    --btn-danger-bg: var(--color-feedback-negative-dark);
+    --btn-danger-bg-hover: var(--color-feedback-negative-darker);
+    --btn-danger-bg-pressed: var(--color-feedback-negative-darkest);
+    --btn-danger-text: var(--color-neutral-light-0);
+
+    /* Button - Disabled */
+    --btn-disabled-bg: var(--color-action-disabled);
+    --btn-disabled-text: var(--color-neutral-dark-70);
+    --btn-disabled-text-secondary: var(--color-action-disabled);
+
+    /* Button - Focus */
+    --btn-focus-ring: var(--color-action-focus);
+
+    /* Select - Base */
+    --select-bg: var(--color-neutral-light-5);
+    --select-border: var(--color-neutral-dark-70);
+    --select-text: var(--color-neutral-dark-90);
+    --select-text-placeholder: var(--color-neutral-light-30);
+
+    /* Select - Hover */
+    --select-bg-hover: var(--color-brand-01-lightest);
+    --select-border-hover: var(--color-action-hover);
+
+    /* Select - Focus */
+    --select-border-focus: var(--color-action-default);
+    --select-outline-focus: var(--color-action-focus);
+
+    /* Select - Error */
+    --select-border-error: var(--color-feedback-negative-base);
+
+    /* Select - Disabled */
+    --select-bg-disabled: var(--color-neutral-light-20);
+    --select-text-disabled: var(--color-neutral-light-30);
+
+    /* Calendar - Base */
+    --calendar-bg: var(--color-neutral-light-0);
+    --calendar-border: var(--color-neutral-light-20);
+
+    /* Calendar - Weekday Headers */
+    --calendar-weekday-text: var(--color-neutral-dark-90);
+
+    /* Calendar - Day Cells */
+    --calendar-day-text: var(--color-neutral-dark-90);
+    --calendar-day-text-next-month: var(--color-neutral-dark-70);
+    --calendar-day-text-today: var(--color-action-default);
+    --calendar-day-bg-hover: var(--color-brand-01-lightest);
+    --calendar-day-bg-selected: var(--color-action-default);
+    --calendar-day-text-selected: var(--color-neutral-light-0);
+    --calendar-day-bg-interval: var(--color-brand-01-lighter);
+    --calendar-day-bg-disabled: var(--color-neutral-light-5);
+    --calendar-day-text-disabled: var(--color-neutral-light-30);
+
+    /* Label - Text Colors */
+    --label-text: var(--color-neutral-dark-90);
+    --label-text-disabled: var(--color-neutral-mid-60);
+    --label-text-required: var(--color-neutral-dark-70);
+
+    /* Listbox - Base */
+    --listbox-bg: var(--color-neutral-light-0);
+    --listbox-border: var(--color-neutral-light-20);
+
+    /* Listbox - Item Option */
+    --listbox-item-option-text: var(--color-neutral-dark-90);
+    --listbox-item-option-bg-hover: var(--color-brand-01-lighter);
+    --listbox-item-option-bg-selected: var(--color-brand-01-lightest);
+    --listbox-item-option-outline-focus: var(--color-action-focus);
+    --listbox-item-option-text-disabled: var(--color-neutral-light-30);
+
+    /* Listbox - Item Action */
+    --listbox-item-action-text: var(--color-action-default);
+    --listbox-item-action-text-hover: var(--color-action-focus);
+    --listbox-item-action-bg-hover: var(--color-brand-01-lighter);
+    --listbox-item-action-text-pressed: var(--color-action-pressed);
+    --listbox-item-action-bg-pressed: var(--color-brand-01-light);
+    --listbox-item-action-outline-focus: var(--color-action-focus);
+    --listbox-item-action-text-disabled: var(--color-neutral-light-30);
+
+    /* Checkbox - Base */
+    --checkbox-bg: var(--color-neutral-light-0);
+    --checkbox-border: var(--color-neutral-dark-70);
+    --checkbox-bg-checked: var(--color-action-default);
+    --checkbox-border-checked: var(--color-action-default);
+    --checkbox-checkmark: var(--color-neutral-light-0);
+
+    /* Input/TextField - Base */
+    --input-bg: var(--color-neutral-light-5);
+    --input-border: var(--color-neutral-light-20);
+    --input-text: var(--color-neutral-dark-90);
+    --input-text-placeholder: var(--color-neutral-mid-60);
+
+    /* Input/TextField - Hover */
+    --input-bg-hover: var(--color-brand-01-lightest);
+
+    /* Input/TextField - Focus */
+    --input-border-focus: var(--color-neutral-dark-70);
+    --input-outline-focus: var(--color-action-focus);
+
+    /* Input/TextField - Error */
+    --input-border-error: var(--color-feedback-negative-base);
+    --input-text-error: var(--color-feedback-negative-base);
+
+    /* Input/TextField - Disabled */
+    --input-bg-disabled: var(--color-neutral-light-20);
+    --input-border-disabled: var(--color-neutral-light-30);
+    --input-text-disabled: var(--color-neutral-dark-70);
+
+    /* Input/TextField - Read-only */
+    --input-text-readonly: var(--color-neutral-dark-70);
+
+    /* Input/TextField - Clear & Actions */
+    --input-action-icon: var(--color-action-default);
+    --input-action-icon-hover: var(--color-action-focus);
+    --input-action-icon-disabled: var(--color-action-disabled);
+    --input-action-icon-bg-hover: var(--color-brand-01-lighter);
+    --input-divider: var(--color-neutral-mid-40);
+
+    /* Input/TextField - Trailing Action Labels */
+    --input-action-label: var(--color-action-default);
+    --input-action-label-hover: var(--color-action-focus);
+    --input-action-label-disabled: var(--color-action-disabled);
+
+    /* Help Text */
+    --help-text: var(--color-neutral-dark-90);
+    --help-text-disabled: var(--color-neutral-mid-60);
+
+    /* Error Text */
+    --error-text: var(--color-feedback-negative-dark);
+    --error-icon: var(--color-feedback-negative-base);
+
+    /* Toast/Toaster - Success */
+    --toast-success-bg: var(--color-feedback-positive-lightest);
+    --toast-success-border: var(--color-feedback-positive-lighter);
+    --toast-success-icon-bg: var(--color-feedback-positive-base);
+    --toast-success-icon: var(--color-neutral-light-0);
+
+    /* Toast/Toaster - Error */
+    --toast-error-bg: var(--color-feedback-negative-lightest);
+    --toast-error-border: var(--color-feedback-negative-lighter);
+    --toast-error-icon-bg: var(--color-feedback-negative-base);
+    --toast-error-icon: var(--color-neutral-light-0);
+
+    /* Toast/Toaster - Warning */
+    --toast-warning-bg: var(--color-feedback-warning-lightest);
+    --toast-warning-border: var(--color-feedback-warning-lighter);
+    --toast-warning-icon-bg: var(--color-feedback-warning-base);
+    --toast-warning-icon: var(--color-neutral-dark-90);
+
+    /* Toast/Toaster - Info */
+    --toast-info-bg: var(--color-feedback-info-lightest);
+    --toast-info-border: var(--color-feedback-info-lighter);
+    --toast-info-icon-bg: var(--color-feedback-info-base);
+    --toast-info-icon: var(--color-neutral-light-0);
+
+    /* Toast/Toaster - Text & Common */
+    --toast-text: var(--color-neutral-dark-90);
+    --toast-divider-opacity: 0.3;
+
+    /* Toast Inline - Icon backgrounds (darker shades for circular icons) */
+    --toast-inline-success-icon-bg: var(--color-feedback-positive-dark);
+    --toast-inline-error-icon-bg: var(--color-feedback-negative-base);
+    --toast-inline-warning-icon-bg: var(--color-feedback-warning-dark);
+    --toast-inline-info-icon-bg: var(--color-feedback-info-dark);
+
+    /* Toast Inline - Title & Support Text */
+    --toast-inline-title: var(--color-neutral-dark-90);
+    --toast-inline-support: var(--color-neutral-dark-80);
+  }
+
+  body {
+    @apply bg-neutral-light-0 text-neutral-dark-90;
+    font-feature-settings:
+      'rlig' 1,
+      'calt' 1;
+  }
+
+  /* Dark mode styles */
+  .dark body {
+    @apply bg-neutral-dark-90 text-neutral-light-5;
+  }
+}
+
+@layer components {
+  /* Focus styles for accessibility */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+
+  /* Disabled state */
+  .disabled {
+    @apply cursor-not-allowed opacity-50;
+  }
+}
+
+@layer utilities {
+  /* Custom animations */
+  .animate-in {
+    animation: fadeIn var(--transition-duration) var(--transition-timing);
+  }
+
+  .animate-out {
+    animation: fadeOut var(--transition-duration) var(--transition-timing);
+  }
+}

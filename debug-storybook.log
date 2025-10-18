@@ -1,0 +1,90 @@
+[14:42:12.065] [INFO] Storybook Upgrade - v9.1.10
+[14:42:12.076] [INFO] detect-projects-spinner-start: Detecting projects...
+[14:42:12.078] [DEBUG] Finding Storybook projects...
+[14:42:12.095] [DEBUG] Found 1 Storybook projects
+[14:42:12.095] [INFO] detect-projects-spinner: Detecting projects: 1 projects
+[14:42:12.096] [DEBUG] Getting Storybook data...
+[14:42:12.096] [DEBUG] Getting Storybook info...
+[14:42:12.096] [DEBUG] Loading main config...
+[14:42:12.440] [DEBUG] Error: Unable to find or evaluate /Users/amilcarteixeira/Developer/Github/animalia-react-reactnative/react-component-library/.storybook/main.ts: SB_CORE-SERVER_0007 (MainFileEvaluationError): Storybook couldn't evaluate your .storybook/main.ts file.
+
+Original error:
+Error: Cannot find module 'vite'
+Require stack:
+- /.storybook/main.ts
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/storybook/dist/common/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/storybook/dist/cli/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/bin/index.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1145:15)
+    at Module._resolveFilename (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:4794:36)
+    at Module._load (node:internal/modules/cjs/loader:986:27)
+    at Module.require (node:internal/modules/cjs/loader:1233:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/.storybook/main.ts:2:29)
+    at Module._compile (node:internal/modules/cjs/loader:1358:14)
+    at Module._compile (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:2258:26)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1416:10)
+    at Object.newLoader [as .ts] (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:2262:9)
+[14:42:12.441] [INFO] detect-projects-spinner-stop: 1 project detected
+[14:42:12.441] [DEBUG] Found 0 valid projects and 1 error projects
+[14:42:12.442] [ERROR] Failed to get projects
+[14:42:12.454] [ERROR] Error: ❌ Storybook found errors while collecting data for the following projects:
+/Developer/Github/animalia-react-reactnative/react-component-library/.storybook:
+Error: Unable to find or evaluate ./.storybook/main.ts: SB_CORE-SERVER_0007 (MainFileEvaluationError): Storybook couldn't evaluate your .storybook/main.ts file.
+
+Original error:
+Error: Cannot find module 'vite'
+Require stack:
+- /.storybook/main.ts
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/storybook/dist/common/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/storybook/dist/cli/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/bin/index.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1145:15)
+    at Module._resolveFilename (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:4794:36)
+    at Module._load (node:internal/modules/cjs/loader:986:27)
+    at Module.require (node:internal/modules/cjs/loader:1233:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/.storybook/main.ts:2:29)
+    at Module._compile (node:internal/modules/cjs/loader:1358:14)
+    at Module._compile (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:2258:26)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1416:10)
+    at Object.newLoader [as .ts] (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:2262:9)
+    at getStorybookData (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:78:2455)
+    at async processProject (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:71:5434)
+Please fix the errors and run the upgrade command again.
+    at getProjects (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:76:10)
+    at async /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:285:1637
+    at async withTelemetry (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/storybook/dist/core-server/index.cjs:42279:12)
+    at async upgrade (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:285:1361)
+    at async Command.<anonymous> (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:291:3312)
+[14:42:12.468] [INFO] Attention: Storybook now collects completely anonymous telemetry regarding usage. This information is used to shape Storybook's roadmap and prioritize features.
+[14:42:12.476] [INFO] You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+[14:42:12.485] [INFO] https://storybook.js.org/telemetry
+[14:42:12.492] [INFO] 
+[14:42:12.934] [ERROR] Error: ❌ Storybook found errors while collecting data for the following projects:
+/Developer/Github/animalia-react-reactnative/react-component-library/.storybook:
+Error: Unable to find or evaluate ./.storybook/main.ts: SB_CORE-SERVER_0007 (MainFileEvaluationError): Storybook couldn't evaluate your .storybook/main.ts file.
+
+Original error:
+Error: Cannot find module 'vite'
+Require stack:
+- /.storybook/main.ts
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/storybook/dist/common/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/storybook/dist/cli/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs
+- /Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/bin/index.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1145:15)
+    at Module._resolveFilename (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:4794:36)
+    at Module._load (node:internal/modules/cjs/loader:986:27)
+    at Module.require (node:internal/modules/cjs/loader:1233:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/.storybook/main.ts:2:29)
+    at Module._compile (node:internal/modules/cjs/loader:1358:14)
+    at Module._compile (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:2258:26)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1416:10)
+    at Object.newLoader [as .ts] (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/esbuild-register/dist/node.js:2262:9)
+    at getStorybookData (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:78:2455)
+    at async processProject (/Users/amilcarteixeira/.npm/_npx/f997e0db94fb5ab5/node_modules/@storybook/cli/dist/bin/index.cjs:71:5434)
+Please fix the errors and run the upgrade command again.
